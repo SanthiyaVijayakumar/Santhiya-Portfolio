@@ -1,0 +1,111 @@
+.contact-section {
+  min-height: 100vh;
+  padding: 100px 120px;
+}
+
+.contact-section h2 {
+  font-size: 2.6rem;
+  margin-bottom: 40px;
+}
+
+/* FORM */
+.contact-form {
+  width: 500px;
+  max-width: 100%;
+}
+
+/* FIELD */
+.field {
+  position: relative;
+  margin-bottom: 35px;
+}
+
+/* INPUTS */
+.field input,
+.field textarea {
+  width: 100%;
+  padding: 18px 16px;
+  font-size: 1.05rem;
+  background: #121212;
+  border: 2px solid #2a2a2a;
+  border-radius: 12px;
+  color: white;
+  outline: none;
+  transition: 0.3s ease;
+}
+
+/* LABEL */
+.field label {
+  position: absolute;
+  top: 50%;
+  left: 16px;
+  transform: translateY(-50%);
+  background: #111;
+  padding: 0 8px;
+  color: #aaa;
+  font-size: 0.95rem;
+  pointer-events: none;
+  transition: 0.3s ease;
+}
+
+/* TEXTAREA LABEL FIX */
+.field textarea + label {
+  top: 20px;
+  transform: none;
+}
+
+/* FOCUS EFFECT */
+.field input:focus,
+.field textarea:focus {
+  border-color: #a855f7;
+}
+
+/* FLOAT LABEL */
+.field input:focus + label,
+.field input:valid + label,
+.field textarea:focus + label,
+.field textarea:valid + label {
+  top: -8px;
+  font-size: 0.8rem;
+  color: #a855f7;
+}
+
+/* BUTTON */
+.contact-form button {
+  padding: 16px 46px;
+  font-size: 1.05rem;
+  font-weight: 600;
+  border: none;
+  border-radius: 30px;
+  cursor: pointer;
+  color: white;
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  transition: 0.3s ease;
+}
+
+.contact-form button:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.45);
+}
+
+.contact-form input,
+.contact-form textarea,
+.contact-form label {
+  color: #fff; /* input text and labels */
+}
+
+.contact-form button {
+  color: #fff;
+}
+
+
+/* RESPONSIVE */
+@media (max-width: 768px) {
+  .contact-section {
+    padding: 80px 30px;
+  }
+
+  .contact-form {
+    width: 100%;
+  }
+}

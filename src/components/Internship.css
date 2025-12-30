@@ -1,0 +1,82 @@
+.internship-section {
+  min-height: 100vh;
+  padding: 100px 120px;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+.internship-section h2 {
+  font-size: 2.6rem;
+  margin-bottom: 50px;
+}
+
+/* CARD */
+.internship-card {
+  max-width: 720px;
+  padding: 45px;
+  border-radius: 24px;
+  background: #1a1a1a;
+  box-shadow: 0 20px 60px rgba(0, 0, 0, 0.8);
+  position: relative;
+}
+
+/* BADGE */
+.badge {
+  position: absolute;
+  top: 24px;
+  right: 24px;
+  padding: 6px 14px;
+  border-radius: 20px;
+  background: #6366f1;
+  font-size: 0.85rem;
+  font-weight: 600;
+}
+
+/* TEXT */
+.internship-card h3 {
+  font-size: 1.7rem;
+  margin-bottom: 6px;
+}
+
+.duration {
+  opacity: 0.75;
+  margin-bottom: 22px;
+}
+
+.internship-card ul {
+  margin: 20px 0;
+  padding-left: 18px;
+}
+
+.internship-card li {
+  margin-bottom: 12px;
+  line-height: 1.5;
+}
+
+/* BUTTON */
+.certificate-btn {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 12px 30px;
+  border-radius: 30px;
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  color: #fff;
+  text-decoration: none;
+  font-weight: 600;
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+}
+
+.certificate-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 12px 30px rgba(99, 102, 241, 0.5);
+}
+
+.internship-card,
+.internship-card h3,
+.internship-card h4,
+.internship-card h5,
+.internship-card p {
+  color: #fff; /* ensures all text inside the card is visible */
+}
+

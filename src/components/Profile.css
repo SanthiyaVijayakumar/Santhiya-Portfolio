@@ -1,0 +1,128 @@
+/* PROFILE SECTION */
+#profile {
+  width: 100%;
+}
+
+/* MAIN CONTAINER */
+.profile-container {
+  min-height: 100vh;
+  display: flex;
+  flex-direction: row;
+  align-items: center;
+  justify-content: space-between;
+  padding: 0 50px;
+  column-gap: 80px;
+}
+
+/* LEFT CONTENT */
+.profile-text {
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  align-items: flex-start;
+  justify-content: center;
+  gap: 16px;              /* equal space between ALL lines */
+  white-space: nowrap;
+}
+
+/* LINE 1 */
+.profile-heading {
+  margin: 0;              /* removed extra margin */
+  font-size: 2.8rem;
+  line-height: 1.3;       /* equal spacing */
+}
+
+.profile-heading span {
+  color: #6366f1;
+  font-weight: bold;
+}
+
+/* LINE 2 */
+.profile-subheading {
+  margin: 0;              /* removed extra margin */
+  font-size: 2rem;
+  line-height: 1.3;       /* equal spacing */
+  white-space: nowrap;
+}
+
+.profile-subheading .java,
+.profile-subheading .frontend {
+  color: #6366f1;
+  font-weight: bolder;
+}
+
+/* LINE 3 */
+.social-icons {
+  display: flex;
+  gap: 22px;
+}
+
+.social-icons a {
+  font-size: 1.6rem;
+  color: #fff;
+  transition: transform 0.3s ease, color 0.3s ease;
+}
+
+.social-icons a:hover {
+  transform: translateY(-4px);
+  color: #6366f1;
+}
+
+/* LINE 4 */
+.resume-btn {
+  padding: 14px 34px;
+  font-size: 1rem;
+  font-weight: 600;
+  color: #fff;
+  background: linear-gradient(135deg, #a855f7, #6366f1);
+  border-radius: 30px;
+  text-decoration: none;
+  transition: all 0.3s ease;
+}
+
+.resume-btn:hover {
+  transform: translateY(-3px);
+  box-shadow: 0 10px 30px rgba(99, 102, 241, 0.4);
+}
+
+/* RIGHT IMAGE */
+.profile-image {
+  flex: 1;
+  display: flex;
+  justify-content: flex-end;
+}
+
+.profile-img {
+  width: 380px;
+  height: 380px;
+  border-radius: 50%;
+  object-fit: cover;
+  border: none;        /* remove border */
+  box-shadow: none;   /* remove border color/shadow */
+  outline: none; 
+}
+
+/* RESPONSIVE */
+@media (max-width: 1024px) {
+  .profile-container {
+    flex-direction: column-reverse;
+    align-items: center;
+    padding: 40px;
+    gap: 40px;
+  }
+
+  .profile-text {
+    white-space: normal;
+    text-align: center;
+    gap: 16px;
+  }
+
+  .profile-subheading {
+    font-size: 1.8rem;
+  }
+
+  .profile-img {
+    width: 300px;
+    height: 300px;
+  }
+}
